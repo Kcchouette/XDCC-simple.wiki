@@ -2,7 +2,7 @@
 
 Listed per version.
 
-## v0.1.X
+## v0.1.x
 
 * Use XML file from iroffer dinoex
 * The path for XDCC list can be URL, file,...
