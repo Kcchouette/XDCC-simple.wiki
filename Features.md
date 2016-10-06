@@ -1,5 +1,3 @@
-# Features of the XDCC-simple software
-
 Listed per version.
 
 ## v0.1.x
