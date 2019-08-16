@@ -13,6 +13,7 @@ Listed per version.
 
 ## v0.2.x
 
+* XML can come from URL
 * You can import/export JSON files (used like a database)
 * Add/edit/remove Bookmarks from JSON
 * A Search input (to search on one/all bot)
